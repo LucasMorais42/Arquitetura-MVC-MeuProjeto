@@ -1,10 +1,9 @@
 <?php
 class Router{
     public function run(){
-        $controller = isset($_GET['controller']) ? $_GET['controller']:'home';
-        $controller = ucfirst(strtolower(controller));
-        'Controller';
-        $controllerFile = "../app/controllers/$controller.php";
+        $controller = isset($_GET['controller']) ? $_GET['controller']:'Home';
+        $controller = ucfirst(strtolower($controller)) . 'Controller';
+        $controllerFile = "../app/Controllers/$controller.php";
 
         if(file_exists($controllerFile)){
             require_once $controllerFile;

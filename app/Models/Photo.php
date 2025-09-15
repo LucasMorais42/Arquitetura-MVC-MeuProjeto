@@ -1,6 +1,7 @@
  <?php
  class Photo{
-    private $photoFile = '..public/assets/images/photo.json';
+    
+    private $photoFile = '../public/assets/images/photo.json';
 
     public function getPhotos(){
         if(file_exists($this->photoFile)){
